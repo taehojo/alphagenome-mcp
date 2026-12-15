@@ -635,9 +635,9 @@ Both need live inference and neither can be precomputed, so they fit the same de
 
 ### AlphaGenome at study scale
 
-**[Rare variants and AlphaGenome-predicted regulatory impact in 85 Alzheimer's disease genes](https://taehojo.github.io/rarevariants/)**: an interactive browser of the rare variants (MAF < 1%) in 85 AD-associated genes from ADSP whole-genome sequencing, scored with AlphaGenome across eight regulatory modalities and compared with case-control allele frequencies in 24,595 ADSP R4 participants, with an independent assessment in 11,545 ADSP R5 participants (Jo et al., manuscript under review). Code and the 9,943-variant analysis table: [taehojo/rarevariants](https://github.com/taehojo/rarevariants).
+**[Rare variants and AlphaGenome-predicted regulatory impact in 85 Alzheimer's disease genes](https://taehojo.github.io/rarevariants/)**: an interactive browser of the rare variants (MAF < 1%) in 85 AD-associated genes from ADSP whole-genome sequencing, scored with AlphaGenome across eight regulatory modalities and compared with case-control allele frequencies in 24,595 ADSP R4 participants, with an independent assessment in 11,545 ADSP R5 participants (Jo et al., *Cell Reports* 45, 118374, 2026; [doi:10.1016/j.celrep.2026.118374](https://doi.org/10.1016/j.celrep.2026.118374)). Code and the 9,943-variant analysis table: [taehojo/rarevariants](https://github.com/taehojo/rarevariants).
 
-The scores in that study were computed with the AlphaGenome Python SDK directly, not with this server, and before its 0.3.0 scoring. They are not output of this server.
+For its large-scale processing, the study used this server to run AlphaGenome predictions in parallel (see Methods in the paper). The study's scores were computed before version 0.3.0, so the current server may return different values for the same variants.
 
 ## Citation
 
